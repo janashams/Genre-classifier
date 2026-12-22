@@ -1,0 +1,10 @@
+﻿# Dataset - downloaded automatically by section 2 of the notebook
+books/
+
+# Training outputs - the model file (255 MB) exceeds GitHub's 100 MB limit
+artifacts/
+
+# Editor / Jupyter clutter
+.ipynb_checkpoints/
+__pycache__/
+.dist/
